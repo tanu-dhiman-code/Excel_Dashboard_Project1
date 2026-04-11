@@ -25,4 +25,6 @@ The Vrinda Store wants to create an annual sales report for 2025. so that, the o
 - Merge all pivot tables into one dashboard and apply slicer to make dynamic.
 
 ## Dashboard
+<img width="1481" height="718" alt="Screenshot 2026-04-10 194711" src="https://github.com/user-attachments/assets/f1c7e78c-9631-44b9-8e4f-7e886853ba66" />
+
 
